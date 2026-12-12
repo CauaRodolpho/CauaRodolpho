@@ -107,44 +107,11 @@ Atualmente curso **Tecnologia em Análise e Desenvolvimento de Sistemas na UNINT
 
 <br /><br />
 
-<a href="https://chronosai-one.vercel.app/">
-  <img width="72%" src="https://raw.githubusercontent.com/CauaRodolpho/Portifolio-Caua-Rodolpho/main/public/projects/chronos.webp" alt="Tela do Chronos" />
-</a>
 
-<h3>Chronos.ai — Educador Financeiro</h3>
 
-<p>Projeto de estudo com formulário financeiro em etapas, histórico de simulações no navegador e integração com IA para diagnóstico e chat contextual.</p>
 
-[![Demo Chronos](https://img.shields.io/badge/LIVE_DEMO-CHRONOS-0891B2?style=for-the-badge&logo=vercel&logoColor=white)](https://chronosai-one.vercel.app/)
-[![Código Chronos](https://img.shields.io/badge/CÓDIGO-GITHUB-111827?style=for-the-badge&logo=github&logoColor=white)](https://github.com/CauaRodolpho/Chronos.ia)
 
-<br /><br />
 
-<a href="https://flowview-two.vercel.app/">
-  <img width="72%" src="https://raw.githubusercontent.com/CauaRodolpho/FlowView/main/docs/flowview-preview.jpg" alt="Dashboard do FlowView" />
-</a>
-
-<h3>FlowView — Dashboards Personalizáveis</h3>
-
-<p>Aplicação Front-End para criar painéis de finanças, vendas e marketing com gráficos, indicadores, tabelas, persistência local, importações e exportações.</p>
-
-[![Demo FlowView](https://img.shields.io/badge/LIVE_DEMO-FLOWVIEW-0891B2?style=for-the-badge&logo=vercel&logoColor=white)](https://flowview-two.vercel.app/)
-[![Código FlowView](https://img.shields.io/badge/CÓDIGO-GITHUB-111827?style=for-the-badge&logo=github&logoColor=white)](https://github.com/CauaRodolpho/FlowView)
-
-<br /><br />
-
-<a href="https://flowstack-ivory.vercel.app/">
-  <img width="72%" src="https://raw.githubusercontent.com/CauaRodolpho/Portifolio-Caua-Rodolpho/main/public/projects/flowtask.webp" alt="Painel do FlowTask" />
-</a>
-
-<h3>FlowTask — Gestão de Projetos e Tarefas</h3>
-
-<p>Aplicação Front-End com quadro Kanban, perfis demonstrativos, revisão de entregas, relatórios de produtividade e importação e exportação de backups.</p>
-
-[![Demo FlowTask](https://img.shields.io/badge/LIVE_DEMO-FLOWTASK-0891B2?style=for-the-badge&logo=vercel&logoColor=white)](https://flowstack-ivory.vercel.app/)
-[![Código FlowTask](https://img.shields.io/badge/CÓDIGO-GITHUB-111827?style=for-the-badge&logo=github&logoColor=white)](https://github.com/CauaRodolpho/FlowStack)
-
-<br /><br />
 
 <a href="https://loja-atelie-phi.vercel.app/">
   <img width="72%" src="https://raw.githubusercontent.com/CauaRodolpho/Loja-Atelie/main/docs/images/home-desktop.webp" alt="Página inicial do Ateliê AnaCraft" />
