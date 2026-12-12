@@ -1,6 +1,6 @@
 <div align="center">
 
-![System Header](https://capsule-render.vercel.app/api?type=waving&color=0:020617,45:0E7490,75:0891B2,100:7C3AED&height=230&section=header&text=CAUA%20RODOLPHO&fontSize=48&fontColor=E6FAFF&fontAlignY=38&desc=FRONT-END%20DEVELOPER%20%7C%20FULL%20STACK%20IN%20PROGRESS&descAlignY=59&descSize=15&animation=fadeIn)
+[![Hero do portfólio de Cauã Rodolpho](https://raw.githubusercontent.com/CauaRodolpho/Portifolio-Caua-Rodolpho/main/docs/images/hero-desktop.jpg)](https://portifolio-caua-rodolpho-hazel.vercel.app/)
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=800&color=22D3EE&center=true&vCenter=true&multiline=false&repeat=true&width=760&height=45&lines=%5BSYSTEM%5D+Inicializando+perfil...;%5BOK%5D+React+%2B+TypeScript+carregados;%5BOK%5D+Interfaces+modernas+e+responsivas;%5BSTATUS%5D+Evoluindo+do+Front-end+para+Full+Stack" alt="Typing animation" />
 
@@ -68,8 +68,32 @@ Atualmente curso **Tecnologia em Análise e Desenvolvimento de Sistemas na UNINT
 
 <div align="center">
 
+<a href="https://lifetracker-ruddy.vercel.app/demo">
+  <img width="90%" src="https://raw.githubusercontent.com/CauaRodolpho/Portifolio-Caua-Rodolpho/main/public/projects/4k/snorkslife-devices.webp" alt="SnorksLife em notebook, tablet e celular" />
+</a>
+
+<h3>SnorksLife — Organização Pessoal</h3>
+
+<p>Produto em beta com tarefas, hábitos e metas. Idealização, prioridades e validação de usabilidade, com desenvolvimento assistido por IA. Demonstração com dados fictícios.</p>
+
+[Explorar demonstração](https://lifetracker-ruddy.vercel.app/demo) · [Estudo de caso](https://lifetracker-ruddy.vercel.app/case-study)
+
+<br /><br />
+
+<a href="https://fullstack-formula1.vercel.app/">
+  <img width="90%" src="https://raw.githubusercontent.com/CauaRodolpho/Portifolio-Caua-Rodolpho/main/public/projects/4k/apexmetrics-devices.webp" alt="ApexMetrics em notebook, tablet e celular" />
+</a>
+
+<h3>ApexMetrics — Fórmula 1 através dos dados</h3>
+
+<p>Aplicação Angular e Express com classificações, calendário, comparação de pilotos e gráficos, integrando uma API própria a fontes externas.</p>
+
+[Demonstração](https://fullstack-formula1.vercel.app/) · [Código](https://github.com/CauaRodolpho/FullStack-Formula1)
+
+<br /><br />
+
 <a href="https://authflow-web-pink.vercel.app/">
-  <img width="72%" src="https://raw.githubusercontent.com/CauaRodolpho/Portifolio-Caua-Rodolpho/main/public/projects/authflow.webp" alt="Tela de autenticação do AuthFlow" />
+  <img width="72%" src="https://raw.githubusercontent.com/CauaRodolpho/Portifolio-Caua-Rodolpho/main/public/projects/4k/authflow-devices.webp" alt="Tela de autenticação do AuthFlow" />
 </a>
 
 <h3>AuthFlow — Autenticação e Gestão de Usuários</h3>
@@ -85,9 +109,9 @@ Atualmente curso **Tecnologia em Análise e Desenvolvimento de Sistemas na UNINT
   <img width="72%" src="https://raw.githubusercontent.com/CauaRodolpho/Portifolio-Caua-Rodolpho/main/public/projects/chronos.webp" alt="Tela do Chronos" />
 </a>
 
-<h3>Chronos — Produtividade e Gestão Inteligente de Tempo</h3>
+<h3>Chronos.ai — Educador Financeiro</h3>
 
-<p>Aplicação responsiva para organizar tarefas e rotinas, acompanhar a produtividade e explorar integrações com serviços de Inteligência Artificial.</p>
+<p>Estudo de interface com formulário financeiro em etapas, histórico local de simulações e integração com IA para diagnósticos e chat contextual.</p>
 
 [![Demo Chronos](https://img.shields.io/badge/LIVE_DEMO-CHRONOS-0891B2?style=for-the-badge&logo=vercel&logoColor=white)](https://chronosai-one.vercel.app/)
 [![Código Chronos](https://img.shields.io/badge/CÓDIGO-GITHUB-111827?style=for-the-badge&logo=github&logoColor=white)](https://github.com/CauaRodolpho/Chronos.ia)
@@ -108,7 +132,7 @@ Atualmente curso **Tecnologia em Análise e Desenvolvimento de Sistemas na UNINT
 <br /><br />
 
 <a href="https://flowstack-ivory.vercel.app/">
-  <img width="72%" src="https://raw.githubusercontent.com/CauaRodolpho/Portifolio-Caua-Rodolpho/main/public/projects/flowtask.webp" alt="Painel do FlowTask" />
+  <img width="72%" src="https://raw.githubusercontent.com/CauaRodolpho/Portifolio-Caua-Rodolpho/main/public/projects/flowtask-dashboard.webp" alt="Painel do FlowTask" />
 </a>
 
 <h3>FlowTask — Gestão de Projetos e Tarefas</h3>
@@ -121,7 +145,7 @@ Atualmente curso **Tecnologia em Análise e Desenvolvimento de Sistemas na UNINT
 <br /><br />
 
 <a href="https://loja-atelie-phi.vercel.app/">
-  <img width="72%" src="https://raw.githubusercontent.com/CauaRodolpho/Loja-Atelie/main/docs/images/home-desktop.webp" alt="Página inicial do Ateliê AnaCraft" />
+  <img width="72%" src="https://raw.githubusercontent.com/CauaRodolpho/Portifolio-Caua-Rodolpho/main/public/projects/4k/anacraft-devices.webp" alt="Página inicial do Ateliê AnaCraft" />
 </a>
 
 <h3>Ateliê AnaCraft — E-commerce Demonstrativo</h3>
