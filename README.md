@@ -114,7 +114,7 @@ Atualmente curso **Tecnologia em Análise e Desenvolvimento de Sistemas na UNINT
 
 
 <a href="https://loja-atelie-phi.vercel.app/">
-  <img width="72%" src="https://raw.githubusercontent.com/CauaRodolpho/Loja-Atelie/main/docs/images/home-desktop.webp" alt="Página inicial do Ateliê AnaCraft" />
+  <img width="72%" src="https://raw.githubusercontent.com/CauaRodolpho/Portifolio-Caua-Rodolpho/main/public/projects/4k/anacraft-devices.webp" alt="Página inicial do Ateliê AnaCraft" />
 </a>
 
 <h3>Ateliê AnaCraft — E-commerce Demonstrativo</h3>
