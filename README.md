@@ -116,7 +116,7 @@ Atualmente curso **Tecnologia em Análise e Desenvolvimento de Sistemas na UNINT
 <p>Loja Front-End de artesanato personalizado com catálogo, busca, filtros, favoritos, carrinho, personalização de produtos e checkout demonstrativo.</p>
 
 [![Demo AnaCraft](https://img.shields.io/badge/LIVE_DEMO-ANACRAFT-0891B2?style=for-the-badge&logo=vercel&logoColor=white)](https://loja-atelie-phi.vercel.app/)
-[![Código AnaCraft](https://img.shields.io/badge/CÓDIGO-GITHUB-111827?style=for-the-badge&logo=github&logoColor=white)](https://github.com/CauaRodolpho/Loja-Atelie)
+**Código privado** · Demonstração pública disponível.
 
 </div>
 
