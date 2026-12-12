@@ -95,7 +95,7 @@ Atualmente curso **Tecnologia em Análise e Desenvolvimento de Sistemas na UNINT
 <br /><br />
 
 <a href="https://authflow-web-pink.vercel.app/">
-  <img width="72%" src="https://raw.githubusercontent.com/CauaRodolpho/Portifolio-Caua-Rodolpho/main/public/projects/authflow.webp" alt="Tela de autenticação do AuthFlow" />
+  <img width="72%" src="https://raw.githubusercontent.com/CauaRodolpho/Portifolio-Caua-Rodolpho/main/public/projects/4k/authflow-devices.webp" alt="AuthFlow em notebook, tablet e celular" />
 </a>
 
 <h3>AuthFlow — Autenticação e Gestão de Usuários</h3>
@@ -106,12 +106,6 @@ Atualmente curso **Tecnologia em Análise e Desenvolvimento de Sistemas na UNINT
 [![Código AuthFlow](https://img.shields.io/badge/CÓDIGO-GITHUB-111827?style=for-the-badge&logo=github&logoColor=white)](https://github.com/CauaRodolpho/authflow-fullstack)
 
 <br /><br />
-
-
-
-
-
-
 
 <a href="https://loja-atelie-phi.vercel.app/">
   <img width="72%" src="https://raw.githubusercontent.com/CauaRodolpho/Portifolio-Caua-Rodolpho/main/public/projects/4k/anacraft-devices.webp" alt="Página inicial do Ateliê AnaCraft" />
