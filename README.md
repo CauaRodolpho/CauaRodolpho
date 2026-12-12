@@ -1,6 +1,6 @@
 <div align="center">
 
-[![Hero do portfólio de Cauã Rodolpho](https://raw.githubusercontent.com/CauaRodolpho/Portifolio-Caua-Rodolpho/main/docs/images/hero-desktop.jpg)](https://portifolio-caua-rodolpho-hazel.vercel.app/)
+![System Header](https://capsule-render.vercel.app/api?type=waving&color=0:020617,45:0E7490,75:0891B2,100:7C3AED&height=230&section=header&text=CAUA%20RODOLPHO&fontSize=48&fontColor=E6FAFF&fontAlignY=38&desc=FRONT-END%20DEVELOPER%20%7C%20FULL%20STACK%20IN%20PROGRESS&descAlignY=59&descSize=15&animation=fadeIn)
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=800&color=22D3EE&center=true&vCenter=true&multiline=false&repeat=true&width=760&height=45&lines=%5BSYSTEM%5D+Inicializando+perfil...;%5BOK%5D+React+%2B+TypeScript+carregados;%5BOK%5D+Interfaces+modernas+e+responsivas;%5BSTATUS%5D+Evoluindo+do+Front-end+para+Full+Stack" alt="Typing animation" />
 
@@ -20,17 +20,17 @@
 ```txt
 > USER ............ Cauã Rodolpho
 > ROLE ............ Desenvolvedor Front-End Júnior
-> LOCATION ........ São Paulo, Brasil
+> LOCATION ........ Barueri, São Paulo, Brasil
 > STATUS .......... Disponível para oportunidades e projetos freelance
 > CURRENT MISSION . Evoluir para Desenvolvedor Full Stack
 ```
 
 Sou desenvolvedor **Front-End em início de carreira**, focado na criação de interfaces modernas, responsivas, acessíveis e bem estruturadas. Transformo estudos em projetos reais usando principalmente **React, TypeScript e Tailwind CSS**.
 
-Atualmente curso **Tecnologia em Análise e Desenvolvimento de Sistemas na UNINTER** e continuo ampliando minha visão Full Stack com a **Formação Node.js Fundamentals**, APIs, autenticação e bancos de dados. Utilizo Inteligência Artificial de forma responsável como apoio em pesquisa, planejamento, revisão de código e resolução de problemas, mantendo as decisões e o desenvolvimento sob minha responsabilidade.
+Atualmente curso **Tecnologia em Análise e Desenvolvimento de Sistemas na UNINTER**. Concluí a **Formação Node.js Fundamentals pela DIO** e sigo aprofundando SQL, modelagem de dados e inglês aplicado à tecnologia. Nos projetos, pratico integração com APIs, autenticação, testes e publicação. Utilizo IA como apoio em planejamento, implementação, revisão e diagnóstico, distinguindo minha contribuição e esse apoio na documentação de cada projeto.
 
 - 🔭 Desenvolvendo projetos próprios e aprimorando meu portfólio.
-- 🌱 Estudando Node.js, fundamentos Full Stack e inglês aplicado à tecnologia.
+- 🌱 Aprofundando SQL, PostgreSQL, fundamentos Full Stack e inglês aplicado à tecnologia.
 - 🎓 Graduando em Análise e Desenvolvimento de Sistemas — UNINTER.
 - 🎯 Buscando minha primeira oportunidade profissional em tecnologia.
 - 🤝 Disponível para colaborar em projetos Front-End e trabalhos freelance.
@@ -47,7 +47,7 @@ Atualmente curso **Tecnologia em Análise e Desenvolvimento de Sistemas na UNINT
 
 ### Back-end e dados
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,prisma&theme=dark" alt="Node.js, Express, MongoDB e Prisma" />
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,prisma&theme=dark" alt="Node.js, Express, MongoDB, PostgreSQL e Prisma" />
 
 ### Ferramentas e fluxo de trabalho
 
@@ -69,31 +69,33 @@ Atualmente curso **Tecnologia em Análise e Desenvolvimento de Sistemas na UNINT
 <div align="center">
 
 <a href="https://lifetracker-ruddy.vercel.app/demo">
-  <img width="90%" src="https://raw.githubusercontent.com/CauaRodolpho/Portifolio-Caua-Rodolpho/main/public/projects/4k/snorkslife-devices.webp" alt="SnorksLife em notebook, tablet e celular" />
+  <img width="72%" src="https://raw.githubusercontent.com/CauaRodolpho/Portifolio-Caua-Rodolpho/main/public/projects/4k/snorkslife-devices.webp" alt="SnorksLife — Organização Pessoal em notebook, tablet e celular" />
 </a>
 
 <h3>SnorksLife — Organização Pessoal</h3>
 
-<p>Produto em beta com tarefas, hábitos e metas. Idealização, prioridades e validação de usabilidade, com desenvolvimento assistido por IA. Demonstração com dados fictícios.</p>
+<p>Produto em beta com tarefas, hábitos, metas, finanças e outros registros da rotina. Idealização, prioridades e validação de usabilidade, com desenvolvimento assistido por IA. Demonstração com dados fictícios.</p>
 
-[Explorar demonstração](https://lifetracker-ruddy.vercel.app/demo) · [Estudo de caso](https://lifetracker-ruddy.vercel.app/case-study)
+[![Demo](https://img.shields.io/badge/LIVE_DEMO-SNORKSLIFE-0891B2?style=for-the-badge&logo=vercel&logoColor=white)](https://lifetracker-ruddy.vercel.app/demo)
+[Estudo de caso](https://lifetracker-ruddy.vercel.app/case-study) · Código privado
 
 <br /><br />
 
 <a href="https://fullstack-formula1.vercel.app/">
-  <img width="90%" src="https://raw.githubusercontent.com/CauaRodolpho/Portifolio-Caua-Rodolpho/main/public/projects/4k/apexmetrics-devices.webp" alt="ApexMetrics em notebook, tablet e celular" />
+  <img width="72%" src="https://raw.githubusercontent.com/CauaRodolpho/Portifolio-Caua-Rodolpho/main/public/projects/4k/apexmetrics-devices.webp" alt="ApexMetrics — Fórmula 1 através dos dados em notebook, tablet e celular" />
 </a>
 
 <h3>ApexMetrics — Fórmula 1 através dos dados</h3>
 
-<p>Aplicação Angular e Express com classificações, calendário, comparação de pilotos e gráficos, integrando uma API própria a fontes externas.</p>
+<p>Aplicação Full Stack com Angular e Express, classificação, calendário, comparação de pilotos e gráficos. Integra API própria, Jolpica e OpenF1, com validação de respostas e tratamento de falhas.</p>
 
-[Demonstração](https://fullstack-formula1.vercel.app/) · [Código](https://github.com/CauaRodolpho/FullStack-Formula1)
+[![Demo](https://img.shields.io/badge/LIVE_DEMO-APEXMETRICS-0891B2?style=for-the-badge&logo=vercel&logoColor=white)](https://fullstack-formula1.vercel.app/)
+[![Código](https://img.shields.io/badge/CÓDIGO-GITHUB-111827?style=for-the-badge&logo=github&logoColor=white)](https://github.com/CauaRodolpho/FullStack-Formula1)
 
 <br /><br />
 
 <a href="https://authflow-web-pink.vercel.app/">
-  <img width="72%" src="https://raw.githubusercontent.com/CauaRodolpho/Portifolio-Caua-Rodolpho/main/public/projects/4k/authflow-devices.webp" alt="Tela de autenticação do AuthFlow" />
+  <img width="72%" src="https://raw.githubusercontent.com/CauaRodolpho/Portifolio-Caua-Rodolpho/main/public/projects/authflow.webp" alt="Tela de autenticação do AuthFlow" />
 </a>
 
 <h3>AuthFlow — Autenticação e Gestão de Usuários</h3>
@@ -111,7 +113,7 @@ Atualmente curso **Tecnologia em Análise e Desenvolvimento de Sistemas na UNINT
 
 <h3>Chronos.ai — Educador Financeiro</h3>
 
-<p>Estudo de interface com formulário financeiro em etapas, histórico local de simulações e integração com IA para diagnósticos e chat contextual.</p>
+<p>Projeto de estudo com formulário financeiro em etapas, histórico de simulações no navegador e integração com IA para diagnóstico e chat contextual.</p>
 
 [![Demo Chronos](https://img.shields.io/badge/LIVE_DEMO-CHRONOS-0891B2?style=for-the-badge&logo=vercel&logoColor=white)](https://chronosai-one.vercel.app/)
 [![Código Chronos](https://img.shields.io/badge/CÓDIGO-GITHUB-111827?style=for-the-badge&logo=github&logoColor=white)](https://github.com/CauaRodolpho/Chronos.ia)
@@ -132,7 +134,7 @@ Atualmente curso **Tecnologia em Análise e Desenvolvimento de Sistemas na UNINT
 <br /><br />
 
 <a href="https://flowstack-ivory.vercel.app/">
-  <img width="72%" src="https://raw.githubusercontent.com/CauaRodolpho/Portifolio-Caua-Rodolpho/main/public/projects/flowtask-dashboard.webp" alt="Painel do FlowTask" />
+  <img width="72%" src="https://raw.githubusercontent.com/CauaRodolpho/Portifolio-Caua-Rodolpho/main/public/projects/flowtask.webp" alt="Painel do FlowTask" />
 </a>
 
 <h3>FlowTask — Gestão de Projetos e Tarefas</h3>
@@ -145,7 +147,7 @@ Atualmente curso **Tecnologia em Análise e Desenvolvimento de Sistemas na UNINT
 <br /><br />
 
 <a href="https://loja-atelie-phi.vercel.app/">
-  <img width="72%" src="https://raw.githubusercontent.com/CauaRodolpho/Portifolio-Caua-Rodolpho/main/public/projects/4k/anacraft-devices.webp" alt="Página inicial do Ateliê AnaCraft" />
+  <img width="72%" src="https://raw.githubusercontent.com/CauaRodolpho/Loja-Atelie/main/docs/images/home-desktop.webp" alt="Página inicial do Ateliê AnaCraft" />
 </a>
 
 <h3>Ateliê AnaCraft — E-commerce Demonstrativo</h3>
